@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - scripts/generate_profile.py
+      - assets/skills.json
       - .github/workflows/profile-analytics.yml
 permissions:
   contents: write

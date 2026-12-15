@@ -46,25 +46,25 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 
 <div align="center">
 
-## `~/` code in numbers
+## `~/` skill radar
 
 <table>
 <tr>
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-dark.svg?v=github-green-1" width="400" alt="Live radar chart of repository languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=radar-layout-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-light.svg?v=radar-layout-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=radar-layout-1" width="440" alt="Skill radar showing documented usage across five project and internship contexts">
 </picture>
 
 </td>
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-dark.svg?v=github-green-1" width="400" alt="GitHub repository and contribution statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-mix-radar-dark.svg?v=radar-layout-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-mix-radar-light.svg?v=radar-layout-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-mix-radar-dark.svg?v=radar-layout-1" width="440" alt="Live radar chart of public repository language byte shares">
 </picture>
 
 </td>

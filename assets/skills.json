@@ -1,0 +1,66 @@
+{
+  "title": "Skill Radar",
+  "scope": [
+    "EyeGuard",
+    "ExamNova",
+    "CareerPilot AI",
+    "Smart Route Finder",
+    "Webotix internship"
+  ],
+  "axes": [
+    {
+      "label": "Frontend",
+      "evidence": [
+        "EyeGuard",
+        "ExamNova",
+        "CareerPilot AI",
+        "Smart Route Finder"
+      ]
+    },
+    {
+      "label": "Backend / APIs",
+      "evidence": [
+        "ExamNova",
+        "CareerPilot AI",
+        "Smart Route Finder",
+        "Webotix internship"
+      ]
+    },
+    {
+      "label": "Databases",
+      "evidence": [
+        "ExamNova",
+        "CareerPilot AI",
+        "Webotix internship"
+      ]
+    },
+    {
+      "label": "AI / Vision",
+      "evidence": [
+        "EyeGuard",
+        "CareerPilot AI",
+        "Webotix internship"
+      ]
+    },
+    {
+      "label": "Real-time",
+      "evidence": [
+        "EyeGuard",
+        "ExamNova"
+      ]
+    },
+    {
+      "label": "Algorithms",
+      "evidence": [
+        "EyeGuard",
+        "Smart Route Finder"
+      ]
+    },
+    {
+      "label": "CI / CD",
+      "evidence": [
+        "EyeGuard"
+      ]
+    }
+  ]
+}

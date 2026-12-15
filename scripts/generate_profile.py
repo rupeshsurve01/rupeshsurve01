@@ -166,6 +166,59 @@ def refresh_showcase(repos, langs, contributions=None):
             label = f'{r["language"] or "Not classified"} · ★ {r["stargazers_count"]} · ⑂ {r["forks_count"]}' if r else "Public metadata unavailable"
             update(OUT / f"showcase-{slug}-{mode}.svg", lambda svg: set_text(svg, "repo-meta", label))
 
+
+def generate_radars(langs):
+    """Draw two matching, borderless radars: documented skills and live language shares."""
+    import math
+    config = json.loads((OUT / "skills.json").read_text(encoding="utf-8"))
+    scope = set(config["scope"])
+    axes = config["axes"]
+    skill_names = [a["label"] for a in axes]
+    counts = [len(set(a["evidence"]) & scope) for a in axes]
+    total = sum(langs.values())
+    pairs = [(name, count * 100 / total) for name, count in langs.most_common(6)] if total else []
+    pairs += [("—", 0)] * (6 - len(pairs))
+    peak = max([v for _, v in pairs] + [0.0001])
+    colors = {
+        "dark": ("#e6edf3", "#8b949e", "#30363d", "#39d353", "#7ee787"),
+        "light": ("#1f2328", "#59636e", "#d0d7de", "#1a7f37", "#2da44e"),
+    }
+    def draw(name, mode, title, labels, vals, display, footer):
+        fg, muted, grid, accent, dot = colors[mode]
+        n = len(labels)
+        def point(i, r):
+            angle = i * 2 * math.pi / n
+            return 220 + r * math.sin(angle), 208 - r * math.cos(angle)
+        def fmt(p):
+            return f"{p[0]:.1f},{p[1]:.1f}"
+        def label(x, y, value, color, size, weight=400):
+            return text(f"{x:.1f}", f"{y:.1f}", value, color, size, weight, "middle")
+        c = [label(220, 23, title, fg, 15, 650)]
+        for f in (.25, .5, .75, 1):
+            points = " ".join(fmt(point(i, 140*f)) for i in range(n))
+            c.append(f'<polygon points="{points}" fill="none" stroke="{grid}" stroke-width="1" opacity=".75"/>')
+        for i in range(n):
+            x, y = point(i, 140)
+            c.append(f'<line x1="220" y1="208" x2="{x:.1f}" y2="{y:.1f}" stroke="{grid}" opacity=".7"/>')
+        ps = [point(i, 140*v) for i, v in enumerate(vals)]
+        points = " ".join(fmt(p) for p in ps)
+        c.append(f'<polygon points="{points}" fill="{accent}" fill-opacity=".19" stroke="{accent}" stroke-width="2" stroke-linejoin="round"/>')
+        for x, y in ps:
+            c.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{dot}"/>')
+        for i in range(n):
+            x, y = point(i, 170)
+            c.extend([label(x, y-2, labels[i], fg, 12, 500), label(x, y+12, display[i], muted, 10)])
+        c.append(label(220, 411, footer, muted, 10))
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="440" height="424" viewBox="0 0 440 424" role="img" aria-label="{escape(title)}">'
+               f'<title>{escape(title)}</title><g font-family="system-ui,Segoe UI,Arial,sans-serif">' + "".join(c) + "</g></svg>\n")
+        (OUT / f"{name}-{mode}.svg").write_text(svg, encoding="utf-8")
+    for mode in colors:
+        draw("skill-radar", mode, config["title"], skill_names, [v / len(scope) for v in counts],
+             [f"{v}/{len(scope)}" for v in counts], f"Documented use across {len(scope)} projects / internship contexts")
+        draw("language-mix-radar", mode, f"{USER} · language mix", [name for name, _ in pairs],
+             [(v/peak)**.45 for _, v in pairs], [f"{v:.1f}%" for _, v in pairs],
+             "Public repository code bytes · curve-scaled shape")
+
 def main():
     OUT.mkdir(exist_ok=True)
     repos = repositories()
@@ -185,6 +238,7 @@ def main():
         print("Contribution calendar refresh unavailable; preserving previous SVGs:", type(exc).__name__, file=sys.stderr)
         print("::warning::Contribution calendar unavailable. Consider configuring a read:user METRICS_TOKEN.")
     refresh_showcase(repos, langs, contributions)
+    generate_radars(langs)
 
 if __name__ == "__main__":
     main()
