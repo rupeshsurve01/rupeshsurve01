@@ -19,8 +19,8 @@ PROJECTS = {
     "smart-route-finder": "Smart Route Finder",
 }
 THEMES = {
-    "dark": ("#0d1117", "#30363d", "#e6edf3", "#9da9b8", "#58a6ff", "#161f2c"),
-    "light": ("#ffffff", "#d0d7de", "#172b4d", "#57606a", "#0969da", "#edf4fc"),
+    "dark": ("#0d1117", "#30363d", "#e6edf3", "#9da9b8", "#39d353", "#12241a"),
+    "light": ("#ffffff", "#d0d7de", "#153320", "#57606a", "#1a7f37", "#edf7ef"),
 }
 def api(path, payload=None, token=TOKEN):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-analytics"}
@@ -111,7 +111,7 @@ def isometric(mode, data):
          text(24, 58, f'{data["totalContributions"]} contributions · rolling GitHub calendar', muted, 13)]
     weeks = data["weeks"]
     peak = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=1) or 1
-    top, left, right = (("#58a6ff","#245a9c","#3477c8") if mode=="dark" else ("#0969da","#084c9c","#3986d7"))
+    top, left, right = (("#39d353","#006d32","#26a641") if mode=="dark" else ("#1a7f37","#116329","#2da44e"))
     for i, week in enumerate(weeks):
         for day in sorted(week["contributionDays"], key=lambda d: d["weekday"]):
             j = day["weekday"]

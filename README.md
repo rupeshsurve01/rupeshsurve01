@@ -6,16 +6,16 @@
   <img src="assets/portrait-v2-dark.svg" width="320" alt="Rupesh Surve — color dot-matrix portrait">
 </picture>
 
-<a href="https://github.com/rupeshsurve01"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=398DDA&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate." alt="Rupesh Surve — software engineering, full-stack and AI"></a>
+<a href="https://github.com/rupeshsurve01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate."><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=1A7F37&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate."><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate." alt="Rupesh Surve — software engineering, full-stack and AI"></picture></a>
 
 <br>
 
 <a href="https://www.linkedin.com/in/rupeshsurve/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://rupeshh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18283D?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
+<a href="https://rupeshh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
 <a href="mailto:rupeshsurve302@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 <a href="https://x.com/rupeshsurve_01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
 
-<img src="https://komarev.com/ghpvc/?username=rupeshsurve01&amp;style=flat&amp;color=398dda&amp;label=profile+views" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=rupeshsurve01&amp;style=flat&amp;color=39d353&amp;label=profile+views" alt="Profile views">
 
 </div>
 
