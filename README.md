@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/portrait-v2-light.svg">
-  <img src="assets/portrait-v2-dark.svg" width="320" alt="Rupesh Surve — color dot-matrix portrait">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/portrait-v3-dark.svg?v=photo-detail-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/portrait-v3-light.svg?v=photo-detail-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/portrait-v3-dark.svg?v=photo-detail-1" width="340" alt="Rupesh Surve — high-resolution color dot-matrix portrait">
 </picture>
 
 <a href="https://github.com/rupeshsurve01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate."><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=1A7F37&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate."><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate." alt="Rupesh Surve — software engineering, full-stack and AI"></picture></a>
