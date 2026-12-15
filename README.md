@@ -1,139 +1,83 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.svg">
-  <img src="assets/portrait-dark.svg" width="240" height="240" alt="Rupesh Surve — animated dot-matrix portrait">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portrait-v2-light.svg">
+  <img src="assets/portrait-v2-dark.svg" width="320" alt="Rupesh Surve — color dot-matrix portrait">
 </picture>
 
-<h1>Rupesh Surve</h1>
-
-<p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=900&amp;color=397BC4&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Software+Engineering;Full-Stack+Development;Building+Practical+Software" alt="Software Engineering | Full-Stack Development | Building Practical Software"></p>
-
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rupeshsurve/">LinkedIn</a>
-  &nbsp; / &nbsp;
-  <a href="https://rupeshh-portfolio.vercel.app/">Portfolio</a>
-  &nbsp; / &nbsp;
-  <a href="mailto:rupeshsurve302@gmail.com">Email</a>
-  &nbsp; / &nbsp;
-  <a href="https://x.com/rupeshsurve_01">X</a>
-</p>
-
----
-
-## 01 / About
-
-I'm a final-year B.Voc Software Development student at Yashavantrao Chavan Institute of Science, Satara, with experience building full-stack applications, AI-powered features and real-time systems.
-
-- **Education:** B.Voc in Software Development · 2024–2027 · CGPA 9.28.
-- **Experience:** Full Stack Developer Intern at Webotix Technology · June–November 2026.
-- **Interests:** Backend engineering, system design, computer vision and AI automation.
-- **Open to:** Software engineering and full-stack development opportunities.
-
-## 02 / Selected Engineering Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 &nbsp; / &nbsp; COMPUTER VISION · DESKTOP</sub>
-      <h3><a href="https://github.com/rupeshsurve01/EyeGuard">EyeGuard</a></h3>
-      <p>Privacy-first desktop eye monitoring with real-time blink detection and viewing-distance estimation using local computer vision.</p>
-      <p><strong>64% fewer inference calls</strong> during simulated user absence through adaptive frame processing; automated testing with GitHub Actions.</p>
-      <p><code>TypeScript</code> <code>Rust</code> <code>Tauri</code> <code>React</code> <code>MediaPipe</code> <code>WASM</code></p>
-      <a href="https://github.com/rupeshsurve01/EyeGuard">Source code ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 &nbsp; / &nbsp; FULL-STACK · SAAS</sub>
-      <h3><a href="https://github.com/rupeshsurve01/examnova-saas-platform">ExamNova</a></h3>
-      <p>Multi-tenant examination platform with isolated teacher workspaces, RBAC, real-time monitoring and asynchronous result processing.</p>
-      <p><strong>68 ms average event latency</strong> in live activity tracking; load-tested with 30 concurrent exam sessions and zero failures in that test.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>Socket.IO</code></p>
-      <a href="https://github.com/rupeshsurve01/examnova-saas-platform">Source code ↗</a> &nbsp;·&nbsp; <a href="https://examnova-saas-platform.vercel.app/">Demo ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 &nbsp; / &nbsp; GENERATIVE AI · FULL-STACK</sub>
-      <h3><a href="https://github.com/rupeshsurve01/career-pilot-ai">CareerPilot AI</a></h3>
-      <p>AI-powered resume analysis and interview preparation platform that generates skill-gap insights, personalized study plans and role-specific interview questions.</p>
-      <p><strong>Engineering:</strong> PDF upload and text extraction pipeline, job-description matching and Google Gemini integration.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini</code></p>
-      <a href="https://github.com/rupeshsurve01/career-pilot-ai">Source code ↗</a> &nbsp;·&nbsp; <a href="https://carrierpilot-ai.netlify.app/">Demo ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 &nbsp; / &nbsp; ALGORITHMS · WEB</sub>
-      <h3><a href="https://github.com/rupeshsurve01/smart-route-finder">Smart Route Finder</a></h3>
-      <p>Route-planning application that computes shortest paths between cities and visualizes them on an interactive map.</p>
-      <p><strong>Engineering:</strong> weighted graphs, Dijkstra's algorithm, traffic simulation and fuel-cost estimation.</p>
-      <p><code>Python</code> <code>Flask</code> <code>JavaScript</code> <code>Leaflet</code></p>
-      <a href="https://github.com/rupeshsurve01/smart-route-finder">Source code ↗</a>
-    </td>
-  </tr>
-</table>
-
-<sub>Performance figures are from project tests and simulations. <a href="https://github.com/rupeshsurve01?tab=repositories">Explore all repositories →</a></sub>
-
-## 03 / Technical Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Java · JavaScript · TypeScript · Python · SQL |
-| Core CS | Data Structures & Algorithms · OOP · DBMS |
-| Frontend | React · HTML5 · CSS3 · Tailwind CSS |
-| Backend | Node.js · Express.js · Laravel · REST APIs |
-| Data & caching | MySQL · MongoDB · Redis |
-| Real-time & background jobs | Socket.IO · BullMQ |
-| AI, computer vision & automation | Google Gemini · MediaPipe · WebAssembly · n8n |
-| Engineering & deployment | Docker · Git · GitHub Actions · CI/CD · Vercel · Render · Railway |
-
-## 04 / Experience
-
-**Webotix Technology — Full Stack Developer Intern**  
-<sub>June 2026 – November 2026 · Satara, India</sub>
-
-- Built a Gemini-powered performance insights feature for a production ERP module.
-- Integrated Razorpay payments, Nodemailer SMTP email flows and Firebase Cloud Messaging notifications.
-- Optimized MySQL queries using indexing and resolved production issues in a Laravel MVC codebase.
-
-## 05 / Achievements & Certifications
-
-| Achievement | Recognition |
-| :--- | :--- |
-| Avishkar Research Competition | **2nd prize**, institute level — EyeGuard |
-| RIT Hackathon | **Top 5 among 20+ teams** — Yojnasetu.ai, government scheme recommendation platform |
-| Problem solving | **300+ DSA problems** across LeetCode and CodeChef |
-| HackerRank | Software Engineer Certification |
-
----
-
-## 06 / GitHub Activity
-
-Repository statistics, language distribution and project activity are generated as SVG files by [GitHub Actions](https://github.com/rupeshsurve01/rupeshsurve01/actions) and refreshed daily.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-overview-light.svg">
-  <img src="assets/github-overview-dark.svg" width="780" alt="Public GitHub repository statistics and language distribution">
-</picture>
+<a href="https://github.com/rupeshsurve01"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2600&amp;pause=1100&amp;color=398DDA&amp;center=true&amp;vCenter=true&amp;width=590&amp;lines=Rupesh+Surve;Software+Engineering;Full-Stack+%26+AI;Build.+Learn.+Iterate." alt="Rupesh Surve — software engineering, full-stack and AI"></a>
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-activity-light.svg">
-  <img src="assets/project-activity-dark.svg" width="780" alt="Live stars, forks and primary languages for featured projects">
-</picture>
+<a href="https://www.linkedin.com/in/rupeshsurve/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+<a href="https://rupeshh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18283D?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
+<a href="mailto:rupeshsurve302@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+<a href="https://x.com/rupeshsurve_01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
+
+<img src="https://komarev.com/ghpvc/?username=rupeshsurve01&amp;style=flat&amp;color=398dda&amp;label=profile+views" alt="Profile views">
 
 </div>
 
-## 07 / Contribution Landscape
+---
+
+## `~/` whoami
+
+Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer vision, and enjoy turning real problems into working software.
+
+- Building **[EyeGuard](https://github.com/rupeshsurve01/EyeGuard)** & **[ExamNova](https://github.com/rupeshsurve01/examnova-saas-platform)**.
+- Final-year B.Voc Software Development student · **9.28 CGPA**.
+- Former Full Stack Developer Intern at **Webotix Technology** — ERP, AI integrations and backend development.
+- Learning **system design, AI and automation** · open to software engineering roles.
+
+<br>
 
 <div align="center">
+
+## `~/` toolbox
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,py,react,tailwind,nodejs,express,laravel,mysql,mongodb,redis,rust,tauri,docker,git,github,githubactions&amp;perline=9" alt="Java, JavaScript, TypeScript, Python, React, Tailwind, Node.js, Express, Laravel, MySQL, MongoDB, Redis, Rust, Tauri, Docker, Git, GitHub and GitHub Actions">
+
+<sub>Also working with Socket.IO · BullMQ · MediaPipe · WebAssembly · Gemini · n8n</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` code in numbers
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/language-radar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/language-radar-light.svg">
+  <img src="assets/language-radar-dark.svg" width="400" alt="Live radar chart of repository languages">
+</picture>
+
+</td>
+<td align="center" width="50%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/number-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/number-card-light.svg">
+  <img src="assets/number-card-dark.svg" width="400" alt="GitHub repository and contribution statistics">
+</picture>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` contribution calendar
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-landscape-dark.svg">
@@ -141,20 +85,90 @@ Repository statistics, language distribution and project activity are generated 
   <img src="assets/contribution-landscape-dark.svg" width="780" alt="3D isometric GitHub contribution calendar">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-  <img src="assets/snake-dark.svg" width="780" alt="Animated snake traversing Rupesh Surve's GitHub contribution graph">
+  <img src="assets/snake-dark.svg" width="780" alt="Animated contribution snake">
 </picture>
 
 </div>
 
-[Explore my GitHub contributions →](https://github.com/rupeshsurve01?tab=overview)
+---
+
+<div align="center">
+
+## `~/` selected work
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/EyeGuard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-EyeGuard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-EyeGuard-light.svg">
+  <img src="assets/showcase-EyeGuard-dark.svg" width="420" alt="EyeGuard — On-device eye tracking and viewing distance for healthier screen habits. 64% fewer inference calls · simulated absence">
+</picture>
+</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/examnova-saas-platform">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-examnova-saas-platform-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-examnova-saas-platform-light.svg">
+  <img src="assets/showcase-examnova-saas-platform-dark.svg" width="420" alt="ExamNova — Multi-tenant exams with isolated workspaces and asynchronous result processing. 68 ms avg. live event latency · 30-session test">
+</picture>
+</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/career-pilot-ai">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-career-pilot-ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-career-pilot-ai-light.svg">
+  <img src="assets/showcase-career-pilot-ai-dark.svg" width="420" alt="CareerPilot AI — Resume analysis, skill-gap insights and tailored interview preparation. AI / PDF Gemini-powered document pipeline">
+</picture>
+</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/smart-route-finder">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-smart-route-finder-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-smart-route-finder-light.svg">
+  <img src="assets/showcase-smart-route-finder-dark.svg" width="420" alt="Smart Route Finder — Shortest paths across weighted graphs with an interactive map interface. Dijkstra weighted graph shortest-path algorithm">
+</picture>
+</a></td>
+</tr>
+</table>
+
+<sub>Benchmarks are from project tests and simulations.</sub>
+
+| project | live | focus |
+| :--- | :---: | :--- |
+| [EyeGuard](https://github.com/rupeshsurve01/EyeGuard) | [Code ↗](https://github.com/rupeshsurve01/EyeGuard) | Computer vision · privacy |
+| [ExamNova](https://github.com/rupeshsurve01/examnova-saas-platform) | [Demo ↗](https://examnova-saas-platform.vercel.app/) | Multi-tenancy · real-time systems |
+| [CareerPilot AI](https://github.com/rupeshsurve01/career-pilot-ai) | [Code ↗](https://github.com/rupeshsurve01/career-pilot-ai) | Gemini · document processing |
+| [Smart Route Finder](https://github.com/rupeshsurve01/smart-route-finder) | [Code ↗](https://github.com/rupeshsurve01/smart-route-finder) | Graph algorithms |
+
+</div>
 
 ---
 
-<p align="center">
-  <sub>Build with purpose. Measure what matters. Keep learning.</sub>
-</p>
+<div align="center">
+
+## `~/` milestones
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/milestones-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg">
+  <img src="assets/milestones-dark.svg" width="780" alt="Second prize at Avishkar, top five at RIT Hackathon, 300+ DSA problems">
+</picture>
+
+<sub>HackerRank Software Engineer Certification · Full Stack Developer Internship, June–November 2026</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub><code>BUILD → TEST → IMPROVE → REPEAT</code></sub>
+
+<sub>GitHub visuals refreshed daily with <a href="https://github.com/rupeshsurve01/rupeshsurve01/actions">GitHub Actions</a> · <a href="https://github.com/rupeshsurve01?tab=repositories">Explore repositories ↗</a></sub>
+
+</div>

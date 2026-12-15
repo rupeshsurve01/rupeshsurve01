@@ -125,6 +125,47 @@ def isometric(mode, data):
     c += [text(24, 254, "Height indicates daily activity · no private repository details displayed", muted, 12)]
     save("contribution-landscape", mode, "Isometric GitHub contribution calendar", 780, 272, c)
 
+
+def refresh_showcase(repos, langs, contributions=None):
+    """Refresh the data fields in the hand-designed profile SVG templates."""
+    import math
+    import re
+    def set_text(svg, key, value):
+        pattern = r'(<text\b[^>]*\bid="' + re.escape(key) + r'"[^>]*>)[^<]*(</text>)'
+        return re.sub(pattern, lambda m: m.group(1) + escape(str(value)) + m.group(2), svg)
+    def update(path, fn):
+        if path.exists():
+            path.write_text(fn(path.read_text(encoding="utf-8")), encoding="utf-8")
+    total = sum(langs.values())
+    pairs = [(name, count * 100 / total) for name, count in langs.most_common(6)] if total else []
+    pairs += [("—", 0)] * (6 - len(pairs))
+    peak = max([v for _, v in pairs] + [0.0001])
+    points = []
+    for i, (_, value) in enumerate(pairs):
+        f = (value / peak) ** .45
+        angle = i * math.pi / 3
+        points.append(f"{200 + 94*f*math.sin(angle):.1f},{138 - 94*f*math.cos(angle):.1f}")
+    def radar(svg):
+        for i, (name, value) in enumerate(pairs):
+            svg = set_text(svg, f"radar-name-{i}", name)
+            svg = set_text(svg, f"radar-value-{i}", f"{value:.1f}%")
+        return re.sub(r'(<polygon id="radar-shape" points=")[^"]*(")', lambda m: m.group(1) + " ".join(points) + m.group(2), svg)
+    def stats(svg):
+        vals = [len(repos), sum(r["stargazers_count"] for r in repos), sum(r["forks_count"] for r in repos)]
+        if contributions is not None:
+            vals.append(contributions)
+        for i, v in enumerate(vals):
+            svg = set_text(svg, f"number-{i}", v)
+        return svg
+    lookup = {r["name"].lower(): r for r in repos}
+    for mode in THEMES:
+        update(OUT / f"language-radar-{mode}.svg", radar)
+        update(OUT / f"number-card-{mode}.svg", stats)
+        for slug in PROJECTS:
+            r = lookup.get(slug.lower())
+            label = f'{r["language"] or "Not classified"} · ★ {r["stargazers_count"]} · ⑂ {r["forks_count"]}' if r else "Public metadata unavailable"
+            update(OUT / f"showcase-{slug}-{mode}.svg", lambda svg: set_text(svg, "repo-meta", label))
+
 def main():
     OUT.mkdir(exist_ok=True)
     repos = repositories()
@@ -134,12 +175,16 @@ def main():
     for mode in THEMES:
         overview(mode, repos, langs)
         projects(mode, repos)
+    contributions = None
     try:
         data = calendar()
+        contributions = data['totalContributions']
         for mode in THEMES:
             isometric(mode, data)
     except Exception as exc:
         print("Contribution calendar refresh unavailable; preserving previous SVGs:", type(exc).__name__, file=sys.stderr)
         print("::warning::Contribution calendar unavailable. Consider configuring a read:user METRICS_TOKEN.")
+    refresh_showcase(repos, langs, contributions)
+
 if __name__ == "__main__":
     main()
