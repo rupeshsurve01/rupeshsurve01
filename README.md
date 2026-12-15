@@ -109,36 +109,16 @@ I'm a final-year B.Voc Software Development student at Yashavantrao Chavan Insti
 
 ---
 
-<!--
-# 📊 GitHub Status:
-![](https://github-readme-stats.vercel.app/api?username=rupeshsurve01&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rupeshsurve01&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rupeshsurve01&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 06 / GitHub Activity
 
-## 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=rupeshsurve01&theme=radical&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
--->
+Repository statistics, language distribution and project activity are generated as SVG files by [GitHub Actions](https://github.com/rupeshsurve01/rupeshsurve01/actions) and refreshed daily.
 
+<!-- Generated analytics images will be displayed after the first successful workflow run. -->
 
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[Explore my GitHub contributions →](https://github.com/rupeshsurve01?tab=overview)
 
 ---
 
-⭐ **Feel free to check out my repositories and connect with me!**
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rupeshsurve01&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=rupeshsurve01&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <sub>Build with purpose. Measure what matters. Keep learning.</sub>
+</p>
