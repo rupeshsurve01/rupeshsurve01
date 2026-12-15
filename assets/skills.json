@@ -62,5 +62,35 @@
         "EyeGuard"
       ]
     }
-  ]
+  ],
+  "technology_ratings": {
+    "title": "Technology Radar",
+    "note": "Custom scores · Java carried over from prior chart",
+    "axes": [
+      {
+        "label": "JavaScript",
+        "value": 81
+      },
+      {
+        "label": "TypeScript",
+        "value": 40
+      },
+      {
+        "label": "React",
+        "value": 75
+      },
+      {
+        "label": "Java",
+        "value": 6.9
+      },
+      {
+        "label": "Node.js",
+        "value": 68
+      },
+      {
+        "label": "Tailwind",
+        "value": 90
+      }
+    ]
+  }
 }

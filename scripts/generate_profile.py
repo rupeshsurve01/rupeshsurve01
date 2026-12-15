@@ -168,7 +168,7 @@ def refresh_showcase(repos, langs, contributions=None):
 
 
 def generate_radars(langs):
-    """Draw two matching, borderless radars: documented skills and live language shares."""
+    """Draw matching radars for documented skills and configurable technology ratings."""
     import math
     config = json.loads((OUT / "skills.json").read_text(encoding="utf-8"))
     scope = set(config["scope"])
@@ -215,9 +215,12 @@ def generate_radars(langs):
     for mode in colors:
         draw("skill-radar", mode, config["title"], skill_names, [v / len(scope) for v in counts],
              [f"{v}/{len(scope)}" for v in counts], f"Documented use across {len(scope)} projects / internship contexts")
-        draw("language-mix-radar", mode, f"{USER} · language mix", [name for name, _ in pairs],
-             [(v/peak)**.45 for _, v in pairs], [f"{v:.1f}%" for _, v in pairs],
-             "Public repository code bytes · curve-scaled shape")
+        ratings = config["technology_ratings"]
+        tech_axes = ratings["axes"]
+        draw("technology-radar", mode, ratings["title"], [a["label"] for a in tech_axes],
+             [a["value"] / 100 for a in tech_axes], [f'{a["value"]:g}%' for a in tech_axes],
+             ratings["note"])
+
 
 def main():
     OUT.mkdir(exist_ok=True)
