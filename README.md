@@ -62,9 +62,9 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-dark.svg?v=technology-ratings-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-light.svg?v=technology-ratings-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-dark.svg?v=technology-ratings-1" width="440" alt="Custom technology radar: JavaScript 81%, TypeScript 40%, React 75%, Java 6.9% (prior chart value), Node.js 68%, Tailwind 90%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-dark.svg?v=technology-ratings-2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-light.svg?v=technology-ratings-2">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/technology-radar-dark.svg?v=technology-ratings-2" width="440" alt="Custom technology radar: JavaScript 81%, TypeScript 55%, React 75%, Java 54%, Node.js 68%, Tailwind 88%">
 </picture>
 
 </td>

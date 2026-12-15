@@ -65,7 +65,7 @@
   ],
   "technology_ratings": {
     "title": "Technology Radar",
-    "note": "Custom scores · Java carried over from prior chart",
+    "note": "Self-assessed technology ratings",
     "axes": [
       {
         "label": "JavaScript",
@@ -73,7 +73,7 @@
       },
       {
         "label": "TypeScript",
-        "value": 40
+        "value": 55
       },
       {
         "label": "React",
@@ -81,7 +81,7 @@
       },
       {
         "label": "Java",
-        "value": 6.9
+        "value": 54
       },
       {
         "label": "Node.js",
@@ -89,7 +89,7 @@
       },
       {
         "label": "Tailwind",
-        "value": 90
+        "value": 88
       }
     ]
   }
