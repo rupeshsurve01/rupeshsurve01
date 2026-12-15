@@ -1,5 +1,16 @@
-<h1 align="center">Hi 👋, I'm Rupesh Surve</h1>
-<h3 align="center">🚀 Software Engineer | MERN Stack | Java | Python | Tailwind CSS | DSA | SQL </h3>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.svg">
+  <img src="assets/portrait-dark.svg" width="240" height="240" alt="Rupesh Surve — animated dot-matrix portrait">
+</picture>
+
+<h1>Rupesh Surve</h1>
+
+<p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=900&amp;color=397BC4&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Software+Engineering;Full-Stack+Development;Building+Practical+Software" alt="Software Engineering | Full-Stack Development | Building Practical Software"></p>
+
+</div>
 
 <p align="center">
   <a href="mailto:rupeshsurve302@gmail.com">
