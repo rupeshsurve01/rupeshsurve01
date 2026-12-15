@@ -53,18 +53,18 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/language-radar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/language-radar-light.svg">
-  <img src="assets/language-radar-dark.svg" width="400" alt="Live radar chart of repository languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/language-radar-dark.svg?v=github-green-1" width="400" alt="Live radar chart of repository languages">
 </picture>
 
 </td>
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/number-card-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/number-card-light.svg">
-  <img src="assets/number-card-dark.svg" width="400" alt="GitHub repository and contribution statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/number-card-dark.svg?v=github-green-1" width="400" alt="GitHub repository and contribution statistics">
 </picture>
 
 </td>
@@ -80,17 +80,17 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 ## `~/` contribution calendar
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-landscape-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-landscape-light.svg">
-  <img src="assets/contribution-landscape-dark.svg" width="780" alt="3D isometric GitHub contribution calendar">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=github-green-1" width="780" alt="3D isometric GitHub contribution calendar">
 </picture>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-  <img src="assets/snake-dark.svg" width="780" alt="Animated contribution snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=github-green-1" width="780" alt="Animated contribution snake">
 </picture>
 
 </div>
@@ -105,32 +105,32 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/EyeGuard">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-EyeGuard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-EyeGuard-light.svg">
-  <img src="assets/showcase-EyeGuard-dark.svg" width="420" alt="EyeGuard — On-device eye tracking and viewing distance for healthier screen habits. 64% fewer inference calls · simulated absence">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-dark.svg?v=github-green-1" width="420" alt="EyeGuard — On-device eye tracking and viewing distance for healthier screen habits. 64% fewer inference calls · simulated absence">
 </picture>
 </a></td>
 <td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/examnova-saas-platform">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-examnova-saas-platform-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-examnova-saas-platform-light.svg">
-  <img src="assets/showcase-examnova-saas-platform-dark.svg" width="420" alt="ExamNova — Multi-tenant exams with isolated workspaces and asynchronous result processing. 68 ms avg. live event latency · 30-session test">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-dark.svg?v=github-green-1" width="420" alt="ExamNova — Multi-tenant exams with isolated workspaces and asynchronous result processing. 68 ms avg. live event latency · 30-session test">
 </picture>
 </a></td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/career-pilot-ai">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-career-pilot-ai-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-career-pilot-ai-light.svg">
-  <img src="assets/showcase-career-pilot-ai-dark.svg" width="420" alt="CareerPilot AI — Resume analysis, skill-gap insights and tailored interview preparation. AI / PDF Gemini-powered document pipeline">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-dark.svg?v=github-green-1" width="420" alt="CareerPilot AI — Resume analysis, skill-gap insights and tailored interview preparation. AI / PDF Gemini-powered document pipeline">
 </picture>
 </a></td>
 <td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/smart-route-finder">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-smart-route-finder-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/showcase-smart-route-finder-light.svg">
-  <img src="assets/showcase-smart-route-finder-dark.svg" width="420" alt="Smart Route Finder — Shortest paths across weighted graphs with an interactive map interface. Dijkstra weighted graph shortest-path algorithm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-dark.svg?v=github-green-1" width="420" alt="Smart Route Finder — Shortest paths across weighted graphs with an interactive map interface. Dijkstra weighted graph shortest-path algorithm">
 </picture>
 </a></td>
 </tr>
@@ -154,9 +154,9 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 ## `~/` milestones
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/milestones-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/milestones-light.svg">
-  <img src="assets/milestones-dark.svg" width="780" alt="Second prize at Avishkar, top five at RIT Hackathon, 300+ DSA problems">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/milestones-dark.svg?v=github-green-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/milestones-light.svg?v=github-green-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/milestones-dark.svg?v=github-green-1" width="780" alt="Second prize at Avishkar, top five at RIT Hackathon, 300+ DSA problems">
 </picture>
 
 <sub>HackerRank Software Engineer Certification · Full Stack Developer Internship, June–November 2026</sub>
