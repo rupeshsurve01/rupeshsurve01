@@ -13,7 +13,7 @@
 </div>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rupeshsurve">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/rupeshsurve/">LinkedIn</a>
   &nbsp; / &nbsp;
   <a href="https://rupeshh-portfolio.vercel.app/">Portfolio</a>
   &nbsp; / &nbsp;
@@ -26,13 +26,12 @@
 
 ## 01 / About
 
-I'm a final-year Software Development student with full-stack development internship experience. I build software that solves practical problems, from privacy-first desktop applications to multi-tenant web platforms.
+I'm a final-year B.Voc Software Development student at Yashavantrao Chavan Institute of Science, Satara, with experience building full-stack applications, AI-powered features and real-time systems.
 
-- Currently building **EyeGuard** and **ExamNova**, with an emphasis on local-first processing, reliable APIs and thoughtful user experiences.
-- Interested in backend engineering, system design, data structures and algorithms.
-- Exploring AI, computer vision and workflow automation.
-- Solved **300+ DSA problems** across coding platforms.
-- Open to software engineering and full-stack development opportunities.
+- **Education:** B.Voc in Software Development · 2024–2027 · CGPA 9.28.
+- **Experience:** Full Stack Developer Intern at Webotix Technology · June–November 2026.
+- **Interests:** Backend engineering, system design, computer vision and AI automation.
+- **Open to:** Software engineering and full-stack development opportunities.
 
 ## 02 / Selected Engineering Projects
 
@@ -41,47 +40,74 @@ I'm a final-year Software Development student with full-stack development intern
     <td width="50%" valign="top">
       <sub>01 &nbsp; / &nbsp; COMPUTER VISION · DESKTOP</sub>
       <h3><a href="https://github.com/rupeshsurve01/EyeGuard">EyeGuard</a></h3>
-      <p>A privacy-first Windows application that monitors blink activity and estimates viewing distance in real time, with all camera processing performed locally.</p>
-      <p><strong>Engineering:</strong> on-device landmark inference, eye aspect ratio, local activity history and automated tests.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code> <code>MediaPipe</code> <code>WASM</code></p>
+      <p>Privacy-first desktop eye monitoring with real-time blink detection and viewing-distance estimation using local computer vision.</p>
+      <p><strong>64% fewer inference calls</strong> during simulated user absence through adaptive frame processing; automated testing with GitHub Actions.</p>
+      <p><code>TypeScript</code> <code>Rust</code> <code>Tauri</code> <code>React</code> <code>MediaPipe</code> <code>WASM</code></p>
       <a href="https://github.com/rupeshsurve01/EyeGuard">Source code ↗</a>
     </td>
     <td width="50%" valign="top">
       <sub>02 &nbsp; / &nbsp; FULL-STACK · SAAS</sub>
       <h3><a href="https://github.com/rupeshsurve01/examnova-saas-platform">ExamNova</a></h3>
-      <p>A multi-tenant examination platform with teacher-owned workspaces, scoped exam access, timed attempts and detailed results.</p>
-      <p><strong>Engineering:</strong> workspace isolation, role-based access, answer auto-save and exam lifecycle management.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
-      <a href="https://github.com/rupeshsurve01/examnova-saas-platform">Source code ↗</a> &nbsp;·&nbsp; <a href="https://examnova-saas-platform.vercel.app">Demo ↗</a>
+      <p>Multi-tenant examination platform with isolated teacher workspaces, RBAC, real-time monitoring and asynchronous result processing.</p>
+      <p><strong>68 ms average event latency</strong> in live activity tracking; load-tested with 30 concurrent exam sessions and zero failures in that test.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>Socket.IO</code></p>
+      <a href="https://github.com/rupeshsurve01/examnova-saas-platform">Source code ↗</a> &nbsp;·&nbsp; <a href="https://examnova-saas-platform.vercel.app/">Demo ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 &nbsp; / &nbsp; ALGORITHMS · WEB</sub>
+      <sub>03 &nbsp; / &nbsp; GENERATIVE AI · FULL-STACK</sub>
+      <h3><a href="https://github.com/rupeshsurve01/career-pilot-ai">CareerPilot AI</a></h3>
+      <p>AI-powered resume analysis and interview preparation platform that generates skill-gap insights, personalized study plans and role-specific interview questions.</p>
+      <p><strong>Engineering:</strong> PDF upload and text extraction pipeline, job-description matching and Google Gemini integration.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini</code></p>
+      <a href="https://github.com/rupeshsurve01/career-pilot-ai">Source code ↗</a> &nbsp;·&nbsp; <a href="https://carrierpilot-ai.netlify.app/">Demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 &nbsp; / &nbsp; ALGORITHMS · WEB</sub>
       <h3><a href="https://github.com/rupeshsurve01/smart-route-finder">Smart Route Finder</a></h3>
-      <p>A route-planning application that computes shortest paths between cities and visualizes them on an interactive map.</p>
+      <p>Route-planning application that computes shortest paths between cities and visualizes them on an interactive map.</p>
       <p><strong>Engineering:</strong> weighted graphs, Dijkstra's algorithm, traffic simulation and fuel-cost estimation.</p>
       <p><code>Python</code> <code>Flask</code> <code>JavaScript</code> <code>Leaflet</code></p>
       <a href="https://github.com/rupeshsurve01/smart-route-finder">Source code ↗</a>
     </td>
-    <td width="50%" valign="top">
-      <sub>04 &nbsp; / &nbsp; MOBILE · CLOUD</sub>
-      <h3><a href="https://github.com/rupeshsurve01/Campus-Lost-and-Found">Campus Lost &amp; Found</a></h3>
-      <p>A native Android application for reporting, searching and recovering lost belongings across a college campus.</p>
-      <p><strong>Engineering:</strong> user authentication, cloud-backed item reports, search and filtering, and Android intent integration.</p>
-      <p><code>Java</code> <code>Android</code> <code>Firebase</code> <code>Firestore</code></p>
-      <a href="https://github.com/rupeshsurve01/Campus-Lost-and-Found">Source code ↗</a>
-    </td>
   </tr>
 </table>
 
-<sub><a href="https://github.com/rupeshsurve01?tab=repositories">Explore all repositories →</a></sub>
+<sub>Performance figures are from project tests and simulations. <a href="https://github.com/rupeshsurve01?tab=repositories">Explore all repositories →</a></sub>
+
+## 03 / Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Java · JavaScript · TypeScript · Python · SQL |
+| Core CS | Data Structures & Algorithms · OOP · DBMS |
+| Frontend | React · HTML5 · CSS3 · Tailwind CSS |
+| Backend | Node.js · Express.js · Laravel · REST APIs |
+| Data & caching | MySQL · MongoDB · Redis |
+| Real-time & background jobs | Socket.IO · BullMQ |
+| AI, computer vision & automation | Google Gemini · MediaPipe · WebAssembly · n8n |
+| Engineering & deployment | Docker · Git · GitHub Actions · CI/CD · Vercel · Render · Railway |
+
+## 04 / Experience
+
+**Webotix Technology — Full Stack Developer Intern**  
+<sub>June 2026 – November 2026 · Satara, India</sub>
+
+- Built a Gemini-powered performance insights feature for a production ERP module.
+- Integrated Razorpay payments, Nodemailer SMTP email flows and Firebase Cloud Messaging notifications.
+- Optimized MySQL queries using indexing and resolved production issues in a Laravel MVC codebase.
+
+## 05 / Achievements & Certifications
+
+| Achievement | Recognition |
+| :--- | :--- |
+| Avishkar Research Competition | **2nd prize**, institute level — EyeGuard |
+| RIT Hackathon | **Top 5 among 20+ teams** — Yojnasetu.ai, government scheme recommendation platform |
+| Problem solving | **300+ DSA problems** across LeetCode and CodeChef |
+| HackerRank | Software Engineer Certification |
 
 ---
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-
 
 <!--
 # 📊 GitHub Status:
