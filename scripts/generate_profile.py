@@ -144,7 +144,7 @@ def refresh_showcase(repos, langs, contributions=None):
     for i, (_, value) in enumerate(pairs):
         f = (value / peak) ** .45
         angle = i * math.pi / 3
-        points.append(f"{200 + 94*f*math.sin(angle):.1f},{138 - 94*f*math.cos(angle):.1f}")
+        points.append(f"{200 + 80*f*math.sin(angle):.1f},{151 - 80*f*math.cos(angle):.1f}")
     def radar(svg):
         for i, (name, value) in enumerate(pairs):
             svg = set_text(svg, f"radar-name-{i}", name)
