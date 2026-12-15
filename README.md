@@ -13,47 +13,69 @@
 </div>
 
 <p align="center">
-  <a href="mailto:rupeshsurve302@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rupeshsurve302%40gmail.com-red?style=for-the-badge&logo=gmail">
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Web%20Development-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Learning-Everyday-brightgreen?style=for-the-badge">
+  <a href="https://linkedin.com/in/rupeshsurve">LinkedIn</a>
+  &nbsp; / &nbsp;
+  <a href="https://rupeshh-portfolio.vercel.app/">Portfolio</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:rupeshsurve302@gmail.com">Email</a>
+  &nbsp; / &nbsp;
+  <a href="https://x.com/rupeshsurve_01">X</a>
 </p>
 
 ---
 
-## 💫 About Me
+## 01 / About
 
-* 🎓 Final-year **B.Voc (Software Development)** student
-* 💼 Currently working as a **Full Stack Developer Intern**
-* 🌱 Learning and building scalable applications using **MERN Stack & Laravel**
-* 💻 Passionate about building **real-world full-stack applications**
-* 🧠 Strong interest in **Backend Development, System Design, APIs & Databases**
-* ⚡ Solved **300+ DSA problems** across coding platforms
----
+I'm a final-year Software Development student with full-stack development internship experience. I build software that solves practical problems, from privacy-first desktop applications to multi-tenant web platforms.
 
-## 💬 Ask Me About
-- 🤝 Collaboration  
-- 🛠️ Tech Support  
-- 🌐 Web Development  
-- 💡 Project Building  
+- Currently building **EyeGuard** and **ExamNova**, with an emphasis on local-first processing, reliable APIs and thoughtful user experiences.
+- Interested in backend engineering, system design, data structures and algorithms.
+- Exploring AI, computer vision and workflow automation.
+- Solved **300+ DSA problems** across coding platforms.
+- Open to software engineering and full-stack development opportunities.
 
----
+## 02 / Selected Engineering Projects
 
-## 📫 Contact Me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 &nbsp; / &nbsp; COMPUTER VISION · DESKTOP</sub>
+      <h3><a href="https://github.com/rupeshsurve01/EyeGuard">EyeGuard</a></h3>
+      <p>A privacy-first Windows application that monitors blink activity and estimates viewing distance in real time, with all camera processing performed locally.</p>
+      <p><strong>Engineering:</strong> on-device landmark inference, eye aspect ratio, local activity history and automated tests.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code> <code>MediaPipe</code> <code>WASM</code></p>
+      <a href="https://github.com/rupeshsurve01/EyeGuard">Source code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 &nbsp; / &nbsp; FULL-STACK · SAAS</sub>
+      <h3><a href="https://github.com/rupeshsurve01/examnova-saas-platform">ExamNova</a></h3>
+      <p>A multi-tenant examination platform with teacher-owned workspaces, scoped exam access, timed attempts and detailed results.</p>
+      <p><strong>Engineering:</strong> workspace isolation, role-based access, answer auto-save and exam lifecycle management.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
+      <a href="https://github.com/rupeshsurve01/examnova-saas-platform">Source code ↗</a> &nbsp;·&nbsp; <a href="https://examnova-saas-platform.vercel.app">Demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 &nbsp; / &nbsp; ALGORITHMS · WEB</sub>
+      <h3><a href="https://github.com/rupeshsurve01/smart-route-finder">Smart Route Finder</a></h3>
+      <p>A route-planning application that computes shortest paths between cities and visualizes them on an interactive map.</p>
+      <p><strong>Engineering:</strong> weighted graphs, Dijkstra's algorithm, traffic simulation and fuel-cost estimation.</p>
+      <p><code>Python</code> <code>Flask</code> <code>JavaScript</code> <code>Leaflet</code></p>
+      <a href="https://github.com/rupeshsurve01/smart-route-finder">Source code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 &nbsp; / &nbsp; MOBILE · CLOUD</sub>
+      <h3><a href="https://github.com/rupeshsurve01/Campus-Lost-and-Found">Campus Lost &amp; Found</a></h3>
+      <p>A native Android application for reporting, searching and recovering lost belongings across a college campus.</p>
+      <p><strong>Engineering:</strong> user authentication, cloud-backed item reports, search and filtering, and Android intent integration.</p>
+      <p><code>Java</code> <code>Android</code> <code>Firebase</code> <code>Firestore</code></p>
+      <a href="https://github.com/rupeshsurve01/Campus-Lost-and-Found">Source code ↗</a>
+    </td>
+  </tr>
+</table>
 
-📧 Email: **rupeshsurve302@gmail.com**  
-✨ Always open to collaboration and exciting projects!
-
----
-
-## 🌟 Quote I Believe In
- "Learn. Code. Build. Repeat."
-
----
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rupesh_surve_01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsurve) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rupeshsurve_01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsurve302@gmail.com ) 
+<sub><a href="https://github.com/rupeshsurve01?tab=repositories">Explore all repositories →</a></sub>
 
 ---
 
