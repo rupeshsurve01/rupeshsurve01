@@ -113,7 +113,43 @@ I'm a final-year B.Voc Software Development student at Yashavantrao Chavan Insti
 
 Repository statistics, language distribution and project activity are generated as SVG files by [GitHub Actions](https://github.com/rupeshsurve01/rupeshsurve01/actions) and refreshed daily.
 
-<!-- Generated analytics images will be displayed after the first successful workflow run. -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-overview-light.svg">
+  <img src="assets/github-overview-dark.svg" width="780" alt="Public GitHub repository statistics and language distribution">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-activity-light.svg">
+  <img src="assets/project-activity-dark.svg" width="780" alt="Live stars, forks and primary languages for featured projects">
+</picture>
+
+</div>
+
+## 07 / Contribution Landscape
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-landscape-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-landscape-light.svg">
+  <img src="assets/contribution-landscape-dark.svg" width="780" alt="3D isometric GitHub contribution calendar">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
+  <img src="assets/snake-dark.svg" width="780" alt="Animated snake traversing Rupesh Surve's GitHub contribution graph">
+</picture>
+
+</div>
 
 [Explore my GitHub contributions →](https://github.com/rupeshsurve01?tab=overview)
 
