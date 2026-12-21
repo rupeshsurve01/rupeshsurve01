@@ -149,7 +149,7 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 
 ---
 
-<div align="center">
+<!-- <div align="center">
 
 ## `~/` milestones
 
@@ -161,7 +161,7 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 
 <sub>HackerRank Software Engineer Certification · Full Stack Developer Internship, June–November 2026</sub>
 
-</div>
+</div> -->
 
 ---
 
