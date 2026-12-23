@@ -101,49 +101,12 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 
 ## `~/` selected work
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/EyeGuard">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-EyeGuard-dark.svg?v=github-green-1" width="420" alt="EyeGuard — On-device eye tracking and viewing distance for healthier screen habits. 64% fewer inference calls · simulated absence">
-</picture>
-</a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/examnova-saas-platform">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-examnova-saas-platform-dark.svg?v=github-green-1" width="420" alt="ExamNova — Multi-tenant exams with isolated workspaces and asynchronous result processing. 68 ms avg. live event latency · 30-session test">
-</picture>
-</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/career-pilot-ai">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-career-pilot-ai-dark.svg?v=github-green-1" width="420" alt="CareerPilot AI — Resume analysis, skill-gap insights and tailored interview preparation. AI / PDF Gemini-powered document pipeline">
-</picture>
-</a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/rupeshsurve01/smart-route-finder">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/showcase-smart-route-finder-dark.svg?v=github-green-1" width="420" alt="Smart Route Finder — Shortest paths across weighted graphs with an interactive map interface. Dijkstra weighted graph shortest-path algorithm">
-</picture>
-</a></td>
-</tr>
-</table>
-
-<sub>Benchmarks are from project tests and simulations.</sub>
-
-| project | live | focus |
+| Project Name | Links | Project Overview |
 | :--- | :---: | :--- |
-| [EyeGuard](https://github.com/rupeshsurve01/EyeGuard) | [Code ↗](https://github.com/rupeshsurve01/EyeGuard) | Computer vision · privacy |
-| [ExamNova](https://github.com/rupeshsurve01/examnova-saas-platform) | [Demo ↗](https://examnova-saas-platform.vercel.app/) | Multi-tenancy · real-time systems |
-| [CareerPilot AI](https://github.com/rupeshsurve01/career-pilot-ai) | [Code ↗](https://github.com/rupeshsurve01/career-pilot-ai) | Gemini · document processing |
-| [Smart Route Finder](https://github.com/rupeshsurve01/smart-route-finder) | [Code ↗](https://github.com/rupeshsurve01/smart-route-finder) | Graph algorithms |
+| **EyeGuard** | [GitHub](https://github.com/rupeshsurve01/EyeGuard) | Privacy-first, offline computer vision application for blink monitoring, viewing-distance estimation and adaptive wellness reminders, with a Windows desktop app and an Android prototype. Adaptive frame processing reduced desktop inference calls by **64% during simulated user absence**.<br><sub><b>Stack:</b> React, TypeScript, Tauri, Rust, MediaPipe, Kotlin</sub> |
+| **ExamNova** | [GitHub](https://github.com/rupeshsurve01/examnova-saas-platform)<br>[Live Demo](https://examnova-saas-platform.vercel.app/) | Multi-tenant examination SaaS with isolated teacher workspaces, role-based access, timed exams, answer auto-save, real-time events, analytics and asynchronous result exports. Recorded **68 ms average live-event latency in a 30-session test**.<br><sub><b>Stack:</b> React, Node.js, Express, MongoDB, Socket.IO, Redis, BullMQ</sub> |
+| **CareerPilot AI** | [GitHub](https://github.com/rupeshsurve01/career-pilot-ai)<br>[Live Demo](https://carrierpilot-ai.netlify.app/) | AI-powered career assistant that analyzes resumes against job descriptions, identifies skill gaps, generates personalized interview questions and learning roadmaps, and exports tailored resumes as PDFs.<br><sub><b>Stack:</b> React, Node.js, Express, MongoDB, Gemini, Puppeteer</sub> |
+| **Smart Route Finder** | [GitHub](https://github.com/rupeshsurve01/smart-route-finder) | Interactive route-planning application implementing **Dijkstra's algorithm** on weighted graphs to find shortest paths between cities, visualize routes on a map, and estimate travel time and fuel costs using simulated traffic.<br><sub><b>Stack:</b> Python, Flask, Leaflet.js, OpenStreetMap</sub> |
 
 </div>
 
