@@ -156,6 +156,61 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
         <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="28" height="28" alt="Flask" title="Flask"> <img src="./assets/tech-icons/leaflet.svg" width="28" height="28" alt="Leaflet.js" title="Leaflet.js"> <img src="./assets/tech-icons/openstreetmap.svg" width="28" height="28" alt="OpenStreetMap" title="OpenStreetMap">
       </td>
     </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>SkillMart</strong><br><sub>Course marketplace</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/SkillMart-MERN"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+        <br><a href="https://skillmart-mern-frontend.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-1A7F37?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Live demo"></a>
+      </td>
+      <td valign="middle" align="left">Full-stack learning marketplace supporting course discovery, enrollment, instructor course management and admin approval workflows. Implements <b>JWT authentication and role-based access</b>, with Cloudinary integration for course image uploads.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="28" height="28" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="28" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="28" height="28" alt="MongoDB" title="MongoDB"><br>
+        <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS"> <img src="./assets/tech-icons/cloudinary.svg" width="28" height="28" alt="Cloudinary" title="Cloudinary"> <img src="./assets/tech-icons/jsonwebtokens.svg" width="28" height="28" alt="JSON Web Tokens" title="JSON Web Tokens">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>Document Forgery Detection</strong><br><sub>Computer vision</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/Document-Forgery-Detection"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">MATLAB-based document image analysis project using <b>SURF feature matching and RANSAC geometric verification</b> to flag possible copy-move manipulation. Compares original and suspected document images to visualize pixel-level differences and candidate altered regions.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=matlab&amp;theme=dark" width="28" height="28" alt="MATLAB" title="MATLAB">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>Campus Lost &amp; Found</strong><br><sub>Android application</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/Campus-Lost-and-Found"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">Native Android application for reporting and recovering lost belongings on campus. Supports account registration, lost/found item submissions, search and filters, and contacting reporters. Uses <b>Firebase Authentication and Cloud Firestore</b> for account and report data.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="28" height="28" alt="Java" title="Java"> <img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" width="28" height="28" alt="Android Studio" title="Android Studio"> <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="28" height="28" alt="Firebase" title="Firebase"> <img src="./assets/tech-icons/xml.svg" width="28" height="28" alt="XML" title="XML"><br>
+        <img src="https://skillicons.dev/icons?i=gradle&amp;theme=dark" width="28" height="28" alt="Gradle" title="Gradle">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>Online Examination Portal</strong><br><sub>Java web application</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/online-examination-portal"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">Java-based examination system built with Servlets, JSP and a DAO-based database layer. Includes admin exam and question management, student login, timed multiple-choice exams, automatic submission and server-side scoring with persisted results.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="28" height="28" alt="Java" title="Java"> <img src="./assets/tech-icons/apachetomcat.svg" width="28" height="28" alt="Apache Tomcat" title="Apache Tomcat"> <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="28" height="28" alt="MySQL" title="MySQL"> <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="28" height="28" alt="JavaScript" title="JavaScript"><br>
+        <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="28" height="28" alt="CSS" title="CSS">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>Restaurant Application</strong><br><sub>MERN web application</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/restaurant-application-MERN"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">Full-stack restaurant website featuring a dish menu and online table reservation workflow. Connects React forms to an Express REST API, validates reservation details and stores bookings in MongoDB with user-facing success and error feedback.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="28" height="28" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="28" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="28" height="28" alt="MongoDB" title="MongoDB"><br>
+        <img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" width="28" height="28" alt="Vite" title="Vite"> <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="28" height="28" alt="CSS" title="CSS">
+      </td>
+    </tr>
   </tbody>
 </table>
 
