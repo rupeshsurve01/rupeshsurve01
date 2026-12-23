@@ -101,12 +101,63 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 
 ## `~/` selected work
 
-| Project Name | Links | Project Overview |
-| :--- | :---: | :--- |
-| **EyeGuard** | [GitHub](https://github.com/rupeshsurve01/EyeGuard) | Privacy-first, offline computer vision application for blink monitoring, viewing-distance estimation and adaptive wellness reminders, with a Windows desktop app and an Android prototype. Adaptive frame processing reduced desktop inference calls by **64% during simulated user absence**.<br><sub><b>Stack:</b> React, TypeScript, Tauri, Rust, MediaPipe, Kotlin</sub> |
-| **ExamNova** | [GitHub](https://github.com/rupeshsurve01/examnova-saas-platform)<br>[Live Demo](https://examnova-saas-platform.vercel.app/) | Multi-tenant examination SaaS with isolated teacher workspaces, role-based access, timed exams, answer auto-save, real-time events, analytics and asynchronous result exports. Recorded **68 ms average live-event latency in a 30-session test**.<br><sub><b>Stack:</b> React, Node.js, Express, MongoDB, Socket.IO, Redis, BullMQ</sub> |
-| **CareerPilot AI** | [GitHub](https://github.com/rupeshsurve01/career-pilot-ai)<br>[Live Demo](https://carrierpilot-ai.netlify.app/) | AI-powered career assistant that analyzes resumes against job descriptions, identifies skill gaps, generates personalized interview questions and learning roadmaps, and exports tailored resumes as PDFs.<br><sub><b>Stack:</b> React, Node.js, Express, MongoDB, Gemini, Puppeteer</sub> |
-| **Smart Route Finder** | [GitHub](https://github.com/rupeshsurve01/smart-route-finder) | Interactive route-planning application implementing **Dijkstra's algorithm** on weighted graphs to find shortest paths between cities, visualize routes on a map, and estimate travel time and fuel costs using simulated traffic.<br><sub><b>Stack:</b> Python, Flask, Leaflet.js, OpenStreetMap</sub> |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="17%">Project</th>
+      <th align="center" width="13%">Links</th>
+      <th align="left" width="50%">Project Overview</th>
+      <th align="center" width="20%">Tech Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle" align="left"><strong>EyeGuard</strong><br><sub>Computer vision</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/EyeGuard"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">Privacy-first, offline computer vision application for blink monitoring, viewing-distance estimation and adaptive wellness reminders, with a Windows desktop app and an Android prototype.<br><br><b>64% fewer desktop inference calls</b> during simulated user absence using adaptive frame processing.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=tauri&amp;theme=dark" width="28" height="28" alt="Tauri" title="Tauri"> <img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" width="28" height="28" alt="Rust" title="Rust"><br>
+<img src="./assets/tech-icons/mediapipe.svg" width="28" height="28" alt="MediaPipe" title="MediaPipe"> <img src="https://skillicons.dev/icons?i=kotlin&amp;theme=dark" width="28" height="28" alt="Kotlin" title="Kotlin">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>ExamNova</strong><br><sub>Multi-tenant SaaS</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/examnova-saas-platform"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+        <br><a href="https://examnova-saas-platform.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-1A7F37?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live demo"></a>
+      </td>
+      <td valign="middle" align="left">Multi-tenant examination SaaS with isolated teacher workspaces, role-based access, timed exams, answer auto-save, real-time events, analytics and asynchronous result exports.<br><br><b>68 ms average live-event latency</b> in a 30-session test.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="28" height="28" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="28" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="28" height="28" alt="MongoDB" title="MongoDB"><br>
+<img src="./assets/tech-icons/socketdotio.svg" width="28" height="28" alt="Socket.IO" title="Socket.IO"> <img src="https://skillicons.dev/icons?i=redis&amp;theme=dark" width="28" height="28" alt="Redis" title="Redis"> <img src="./assets/tech-icons/bullmq.svg" width="28" height="28" alt="BullMQ (job queue)" title="BullMQ (job queue)">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>CareerPilot AI</strong><br><sub>Generative AI</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/career-pilot-ai"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+        <br><a href="https://carrierpilot-ai.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-1A7F37?style=flat-square&amp;logo=netlify&amp;logoColor=white" alt="Live demo"></a>
+      </td>
+      <td valign="middle" align="left">AI-powered career assistant that analyzes resumes against job descriptions, identifies skill gaps, generates personalized interview questions and learning roadmaps, and exports tailored resumes as PDFs.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="28" height="28" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="28" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="28" height="28" alt="MongoDB" title="MongoDB"><br>
+<img src="./assets/tech-icons/googlegemini.svg" width="28" height="28" alt="Google Gemini" title="Google Gemini"> <img src="./assets/tech-icons/puppeteer.svg" width="28" height="28" alt="Puppeteer" title="Puppeteer">
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" align="left"><strong>Smart Route Finder</strong><br><sub>Graph algorithms</sub></td>
+      <td valign="middle" align="center">
+        <a href="https://github.com/rupeshsurve01/smart-route-finder"><img src="https://img.shields.io/badge/GitHub-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
+      </td>
+      <td valign="middle" align="left">Interactive route-planning application implementing <b>Dijkstra's algorithm</b> on weighted graphs to find shortest paths between cities, visualize routes on a map, and estimate travel time and fuel costs using simulated traffic.</td>
+      <td valign="middle" align="center">
+        <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="28" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="28" height="28" alt="Flask" title="Flask"> <img src="./assets/tech-icons/leaflet.svg" width="28" height="28" alt="Leaflet.js" title="Leaflet.js"> <img src="./assets/tech-icons/openstreetmap.svg" width="28" height="28" alt="OpenStreetMap" title="OpenStreetMap">
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 </div>
 
