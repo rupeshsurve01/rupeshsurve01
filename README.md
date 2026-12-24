@@ -15,7 +15,6 @@
 <a href="mailto:rupeshsurve302@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 <a href="https://x.com/rupeshsurve_01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
 
-<img src="https://komarev.com/ghpvc/?username=rupeshsurve01&amp;style=flat&amp;color=39d353&amp;label=profile+views" alt="Profile views">
 
 </div>
 
@@ -26,7 +25,7 @@
 Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer vision, and enjoy turning real problems into working software.
 
 - Building **[EyeGuard](https://github.com/rupeshsurve01/EyeGuard)** & **[ExamNova](https://github.com/rupeshsurve01/examnova-saas-platform)**.
-- Final-year B.Voc Software Development student · **9.28 CGPA**.
+- Final-year B.Voc Software Development student · **9.35 CGPA**.
 - Former Full Stack Developer Intern at **Webotix Technology** — ERP, AI integrations and backend development.
 - Learning **system design, AI and automation** · open to software engineering roles.
 
