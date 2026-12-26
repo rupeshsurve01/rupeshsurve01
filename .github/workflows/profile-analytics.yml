@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - scripts/generate_profile.py
+      - scripts/style_snake.py
       - assets/skills.json
       - .github/workflows/profile-analytics.yml
 permissions:
@@ -28,16 +29,21 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python scripts/generate_profile.py
+      - name: Prepare snake workspace
+        run: mkdir -p .profile-snake-raw
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         continue-on-error: true
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-light.svg?color_snake=%231a7f37&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%231a7f37
-            assets/snake-dark.svg?palette=github-dark&color_snake=%2339d353&color_dots=%23161b22,%230e4429,%23006d32,%2326a641,%2339d353
+            .profile-snake-raw/snake-light.svg?color_snake=%231a7f37&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%231a7f37
+            .profile-snake-raw/snake-dark.svg?palette=github-dark&color_snake=%2339d353&color_dots=%23161b22,%230e4429,%23006d32,%2326a641,%2339d353
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Style contribution snake
+        continue-on-error: true
+        run: python scripts/style_snake.py
       - name: Commit generated assets
         run: |
           git config user.name 'github-actions[bot]'

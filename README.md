@@ -87,9 +87,9 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=github-green-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-light.svg?v=github-green-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=github-green-1" width="780" alt="Animated contribution snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=emerald-arcade-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-light.svg?v=emerald-arcade-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/snake-dark.svg?v=emerald-arcade-1" width="780" alt="Animated emerald contribution snake with colored activity tiles and a collection progress meter">
 </picture>
 
 </div>
