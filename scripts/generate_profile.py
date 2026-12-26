@@ -106,7 +106,7 @@ def projects(mode, repos):
     save("project-activity", mode, "Featured repository stars, forks and primary languages", 780, 260, c)
 
 def isometric(mode, data):
-    """Draw the actual contribution calendar as a compact, diagonal 3D grid."""
+    """Draw the diagonal contribution grid with taller columns and live activity totals."""
     import math
 
     weeks = data["weeks"]
@@ -115,18 +115,23 @@ def isometric(mode, data):
             for d in week["contributionDays"] if 0 <= d["weekday"] < 7}
     peak = max((day["contributionCount"] for day in days.values()), default=0) or 1
 
-    # Compact axonometric projection: weeks advance at a shallow angle
-    # and the seven-day axis has extra depth, so the plot uses the canvas.
-    width, pad = 900, 20
-    day_scale, week_slope, day_slope = 1.18, .22, 1.10
-    wx = (width - 2 * pad) / (n_weeks + 7 * day_scale)
-    wy, dx, dy = week_slope * wx, day_scale * wx, day_slope * wx
-    max_height = 3.95 * wx
+    # Equal isometric axes: every week runs down-right, every weekday down-left.
+    width, pad = 900, 28
+    dx = (width - 2 * pad) / (n_weeks + 7)
+    dy = dx / math.sqrt(3)
+    max_height = 6.0 * dx
     heights = {cell: max(1.5, max_height * d["contributionCount"] / peak)
                if d["contributionCount"] else 0 for cell, d in days.items()}
-    min_y = min([0] + [i * wy + j * dy - h for (i, j), h in heights.items()])
+    min_y = min([0] + [(i + j) * dy - h for (i, j), h in heights.items()])
     ox, oy = pad + 7 * dx, pad - min_y
-    height = math.ceil(n_weeks * wy + 7 * dy - min_y + 2 * pad + 3)
+    height = math.ceil((n_weeks + 7) * dy - min_y + 2 * pad)
+    # Reserve only the upper-right triangle for stats. If a short calendar
+    # would intersect the text, move the chart down instead.
+    stats_x, stats_bottom = 545, 159
+    safe_y = oy + (stats_x - ox) / math.sqrt(3) - max_height
+    extra_top = max(0, math.ceil(stats_bottom + 12 - safe_y))
+    oy += extra_top
+    height += extra_top
 
     # Pale inactive tiles echo classic isometric calendars; green columns
     # darken and grow with the day's contribution count.
@@ -140,7 +145,7 @@ def isometric(mode, data):
     ]
 
     def point(i, j, z=0):
-        return ox + i * wx - j * dx, oy + i * wy + j * dy - z
+        return ox + (i - j) * dx, oy + (i + j) * dy - z
 
     def face(points, fill, stroke="none"):
         coords = " ".join(f"{x:.2f},{y:.2f}" for x, y in points)
@@ -152,21 +157,9 @@ def isometric(mode, data):
         n = day["contributionCount"]
         return escape(f"{date}: {n} contribution" + ("" if n == 1 else "s"))
 
-    # A thin neutral edge gives the calendar a continuous platform without
-    # implying any activity on zero-contribution dates.
-    cells = sorted(days, key=lambda cell: (cell[0] * wy + cell[1] * dy, cell[0]))
-    c = []
-    edge_left, edge_right = (("#aab6bb", "#c1cbd0") if mode == "dark"
-                             else ("#acb9c0", "#c8d1d7"))
-    for i, j in cells:
-        if (i, j + 1) not in days:
-            c.append(face([point(i, j + 1), point(i + 1, j + 1),
-                           point(i + 1, j + 1, -3), point(i, j + 1, -3)], edge_left))
-        if (i + 1, j) not in days:
-            c.append(face([point(i + 1, j + 1), point(i + 1, j),
-                           point(i + 1, j, -3), point(i + 1, j + 1, -3)], edge_right))
-
     # Draw the ground first so adjacent tiles remain a continuous platform.
+    cells = sorted(days, key=lambda cell: (sum(cell), cell[0]))
+    c = []
     for i, j in cells:
         day = days[i, j]
         n = day["contributionCount"]
@@ -196,11 +189,41 @@ def isometric(mode, data):
                  + face([front_t, r_t, r, front], right)
                  + face([back_t, r_t, front_t, l_t], top) + "</g>")
 
+    # Keep the adjacent copy limited to metrics calculated from the same
+    # daily tiles; do not label all contributions as commits.
+    _, _, fg, muted, accent, _ = THEMES[mode]
+    total = sum(d["contributionCount"] for d in days.values())
+    active_days = sum(d["contributionCount"] > 0 for d in days.values())
+    longest = streak = 0
+    previous_slot = None
+    for i, j in sorted(days):
+        slot = i * 7 + j
+        if days[i, j]["contributionCount"] > 0:
+            streak = streak + 1 if previous_slot is not None and slot == previous_slot + 1 else 1
+            previous_slot = slot
+            longest = max(longest, streak)
+        else:
+            streak, previous_slot = 0, None
+    best_day = max((d["contributionCount"] for d in days.values()), default=0)
+
+    metrics = [
+        (stats_x, 79, f"{total:,}", "Contributions"),
+        (stats_x + 165, 79, f"{active_days:,}", "Active days"),
+        (stats_x, 138, f"{longest} days", "Longest streak"),
+        (stats_x + 165, 138, f"{best_day:,}", "Most in one day"),
+    ]
+    c.append('<g font-family="system-ui,Segoe UI,Arial,sans-serif" id="activity-summary">'
+             + text(stats_x, 38, "Contribution activity", fg, 19, 650))
+    for x, y, value, label in metrics:
+        c.extend([text(x, y, value, accent, 28, 700),
+                  text(x, y + 20, label, muted, 14)])
+    c.append("</g>")
+
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">'
            '<title id="title">3D contribution calendar</title>'
            '<desc id="desc">A rolling calendar of GitHub contributions. Each tile is one day; '
-           'green columns rise with contribution count.</desc>'
+           'green columns rise with contribution count. Summary figures show contributions, active days, longest streak and the highest daily count.</desc>'
            + "".join(c) + "</svg>\n")
     (OUT / f"contribution-landscape-{mode}.svg").write_text(svg, encoding="utf-8")
 

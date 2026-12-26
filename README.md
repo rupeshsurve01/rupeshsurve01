@@ -79,9 +79,9 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 ## `~/` contribution calendar
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=compact-grid-3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-light.svg?v=compact-grid-3">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=compact-grid-3" width="780" alt="Compact diagonal 3D GitHub contribution calendar with green columns representing daily activity">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=diagonal-stats-4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-light.svg?v=diagonal-stats-4">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/contribution-landscape-dark.svg?v=diagonal-stats-4" width="780" alt="Diagonal 3D GitHub contribution calendar with taller green columns and contribution activity statistics">
 </picture>
 
 <br><br>
