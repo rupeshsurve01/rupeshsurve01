@@ -115,16 +115,18 @@ def isometric(mode, data):
             for d in week["contributionDays"] if 0 <= d["weekday"] < 7}
     peak = max((day["contributionCount"] for day in days.values()), default=0) or 1
 
-    # Equal isometric axes: every week runs down-right, every weekday down-left.
-    width, pad = 900, 28
-    dx = (width - 2 * pad) / (n_weeks + 7)
-    dy = dx / math.sqrt(3)
-    max_height = 3.95 * dx
+    # Compact axonometric projection: weeks advance at a shallow angle
+    # and the seven-day axis has extra depth, so the plot uses the canvas.
+    width, pad = 900, 20
+    day_scale, week_slope, day_slope = 1.18, .22, 1.10
+    wx = (width - 2 * pad) / (n_weeks + 7 * day_scale)
+    wy, dx, dy = week_slope * wx, day_scale * wx, day_slope * wx
+    max_height = 3.95 * wx
     heights = {cell: max(1.5, max_height * d["contributionCount"] / peak)
                if d["contributionCount"] else 0 for cell, d in days.items()}
-    min_y = min([0] + [(i + j) * dy - h for (i, j), h in heights.items()])
+    min_y = min([0] + [i * wy + j * dy - h for (i, j), h in heights.items()])
     ox, oy = pad + 7 * dx, pad - min_y
-    height = math.ceil((n_weeks + 7) * dy - min_y + 2 * pad)
+    height = math.ceil(n_weeks * wy + 7 * dy - min_y + 2 * pad + 3)
 
     # Pale inactive tiles echo classic isometric calendars; green columns
     # darken and grow with the day's contribution count.
@@ -138,7 +140,7 @@ def isometric(mode, data):
     ]
 
     def point(i, j, z=0):
-        return ox + (i - j) * dx, oy + (i + j) * dy - z
+        return ox + i * wx - j * dx, oy + i * wy + j * dy - z
 
     def face(points, fill, stroke="none"):
         coords = " ".join(f"{x:.2f},{y:.2f}" for x, y in points)
@@ -150,9 +152,21 @@ def isometric(mode, data):
         n = day["contributionCount"]
         return escape(f"{date}: {n} contribution" + ("" if n == 1 else "s"))
 
-    # Draw the ground first so adjacent tiles remain a continuous platform.
-    cells = sorted(days, key=lambda cell: (sum(cell), cell[0]))
+    # A thin neutral edge gives the calendar a continuous platform without
+    # implying any activity on zero-contribution dates.
+    cells = sorted(days, key=lambda cell: (cell[0] * wy + cell[1] * dy, cell[0]))
     c = []
+    edge_left, edge_right = (("#aab6bb", "#c1cbd0") if mode == "dark"
+                             else ("#acb9c0", "#c8d1d7"))
+    for i, j in cells:
+        if (i, j + 1) not in days:
+            c.append(face([point(i, j + 1), point(i + 1, j + 1),
+                           point(i + 1, j + 1, -3), point(i, j + 1, -3)], edge_left))
+        if (i + 1, j) not in days:
+            c.append(face([point(i + 1, j + 1), point(i + 1, j),
+                           point(i + 1, j, -3), point(i + 1, j + 1, -3)], edge_right))
+
+    # Draw the ground first so adjacent tiles remain a continuous platform.
     for i, j in cells:
         day = days[i, j]
         n = day["contributionCount"]
