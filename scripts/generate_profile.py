@@ -106,24 +106,89 @@ def projects(mode, repos):
     save("project-activity", mode, "Featured repository stars, forks and primary languages", 780, 260, c)
 
 def isometric(mode, data):
-    bg, border, fg, muted, accent, panel = THEMES[mode]
-    c = [text(24, 36, "Contribution landscape", fg, 23, 650),
-         text(24, 58, f'{data["totalContributions"]} contributions · rolling GitHub calendar', muted, 13)]
+    """Draw the actual contribution calendar as a compact, diagonal 3D grid."""
+    import math
+
     weeks = data["weeks"]
-    peak = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=1) or 1
-    top, left, right = (("#39d353","#006d32","#26a641") if mode=="dark" else ("#1a7f37","#116329","#2da44e"))
-    for i, week in enumerate(weeks):
-        for day in sorted(week["contributionDays"], key=lambda d: d["weekday"]):
-            j = day["weekday"]
-            n = day["contributionCount"]
-            x, y = 88+i*12-j*6, 105+i*1.5+j*6
-            h = 2+54*(n/peak)**0.55 if n else 1
-            a,b = 5.4, 3.0
-            c += [poly([(x-a,y-b-h),(x,y-h),(x,y),(x-a,y-b)],left if n else border),
-                  poly([(x,y-h),(x+a,y-b-h),(x+a,y-b),(x,y)],right if n else border),
-                  poly([(x-a,y-b-h),(x,y-2*b-h),(x+a,y-b-h),(x,y-h)],top if n else panel)]
-    c += [text(24, 254, "Height indicates daily activity · no private repository details displayed", muted, 12)]
-    save("contribution-landscape", mode, "Isometric GitHub contribution calendar", 780, 272, c)
+    n_weeks = max(1, len(weeks))
+    days = {(i, d["weekday"]): d for i, week in enumerate(weeks)
+            for d in week["contributionDays"] if 0 <= d["weekday"] < 7}
+    peak = max((day["contributionCount"] for day in days.values()), default=0) or 1
+
+    # Equal isometric axes: every week runs down-right, every weekday down-left.
+    width, pad = 900, 28
+    dx = (width - 2 * pad) / (n_weeks + 7)
+    dy = dx / math.sqrt(3)
+    max_height = 3.95 * dx
+    heights = {cell: max(1.5, max_height * d["contributionCount"] / peak)
+               if d["contributionCount"] else 0 for cell, d in days.items()}
+    min_y = min([0] + [(i + j) * dy - h for (i, j), h in heights.items()])
+    ox, oy = pad + 7 * dx, pad - min_y
+    height = math.ceil((n_weeks + 7) * dy - min_y + 2 * pad)
+
+    # Pale inactive tiles echo classic isometric calendars; green columns
+    # darken and grow with the day's contribution count.
+    base, grid = (("#e5e9eb", "#adb8bf") if mode == "dark"
+                  else ("#e7ecef", "#b9c3cb"))
+    greens = [
+        ("#a7e8b5", "#6cc481", "#8ed69e"),
+        ("#6bd583", "#2d9a52", "#4bb969"),
+        ("#35b866", "#1c793e", "#25974d"),
+        ("#268a4d", "#105b34", "#19723f"),
+    ]
+
+    def point(i, j, z=0):
+        return ox + (i - j) * dx, oy + (i + j) * dy - z
+
+    def face(points, fill, stroke="none"):
+        coords = " ".join(f"{x:.2f},{y:.2f}" for x, y in points)
+        return (f'<polygon points="{coords}" fill="{fill}" stroke="{stroke}" '
+                'stroke-width=".45" stroke-linejoin="round"/>')
+
+    def tooltip(i, j, day):
+        date = day.get("date") or f"Week {i + 1} · day {j + 1}"
+        n = day["contributionCount"]
+        return escape(f"{date}: {n} contribution" + ("" if n == 1 else "s"))
+
+    # Draw the ground first so adjacent tiles remain a continuous platform.
+    cells = sorted(days, key=lambda cell: (sum(cell), cell[0]))
+    c = []
+    for i, j in cells:
+        day = days[i, j]
+        n = day["contributionCount"]
+        corners = [point(i, j), point(i + 1, j),
+                   point(i + 1, j + 1), point(i, j + 1)]
+        c.append(f'<g data-week="{i}" data-weekday="{j}" data-count="{n}">'
+                 f'<title>{tooltip(i, j, day)}</title>{face(corners, base, grid)}</g>')
+
+    # Draw columns back-to-front for consistent depth occlusion.
+    for i, j in cells:
+        day = days[i, j]
+        n = day["contributionCount"]
+        if n <= 0:
+            continue
+        h = heights[i, j]
+        ratio = n / peak
+        level = 0 if ratio <= .12 else 1 if ratio <= .30 else 2 if ratio <= .56 else 3
+        top, left, right = greens[level]
+        inset = .025
+        a, b = i + inset, j + inset
+        d, e = i + 1 - inset, j + 1 - inset
+        back, r, front, l = point(a, b), point(d, b), point(d, e), point(a, e)
+        back_t, r_t, front_t, l_t = (point(a, b, h), point(d, b, h),
+                                        point(d, e, h), point(a, e, h))
+        c.append(f'<g class="column"><title>{tooltip(i, j, day)}</title>'
+                 + face([l_t, front_t, front, l], left)
+                 + face([front_t, r_t, r, front], right)
+                 + face([back_t, r_t, front_t, l_t], top) + "</g>")
+
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+           f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">'
+           '<title id="title">3D contribution calendar</title>'
+           '<desc id="desc">A rolling calendar of GitHub contributions. Each tile is one day; '
+           'green columns rise with contribution count.</desc>'
+           + "".join(c) + "</svg>\n")
+    (OUT / f"contribution-landscape-{mode}.svg").write_text(svg, encoding="utf-8")
 
 
 def refresh_showcase(repos, langs, contributions=None):
