@@ -119,17 +119,20 @@ def isometric(mode, data):
     width, pad = 900, 28
     dx = (width - 2 * pad) / (n_weeks + 7)
     dy = dx / math.sqrt(3)
-    max_height = 6.0 * dx
+    max_height = 8.25 * dx
     heights = {cell: max(1.5, max_height * d["contributionCount"] / peak)
                if d["contributionCount"] else 0 for cell, d in days.items()}
     min_y = min([0] + [(i + j) * dy - h for (i, j), h in heights.items()])
     ox, oy = pad + 7 * dx, pad - min_y
     height = math.ceil((n_weeks + 7) * dy - min_y + 2 * pad)
-    # Reserve only the upper-right triangle for stats. If a short calendar
-    # would intersect the text, move the chart down instead.
-    stats_x, stats_bottom = 545, 159
-    safe_y = oy + (stats_x - ox) / math.sqrt(3) - max_height
-    extra_top = max(0, math.ceil(stats_bottom + 12 - safe_y))
+    # Keep the summary inside the upper-right triangle. Use the actual
+    # heights of columns reaching that region rather than a worst-case
+    # global peak, preserving the preferred diagonal whenever possible.
+    stats_x, stats_bottom = 545, 210
+    near_summary = [oy + (i + j) * dy - heights[i, j] for i, j in days
+                    if ox + (i + 1 - j) * dx >= stats_x - 8]
+    safe_y = min(near_summary, default=height)
+    extra_top = max(0, math.ceil(stats_bottom + 16 - safe_y))
     oy += extra_top
     height += extra_top
 
@@ -138,10 +141,10 @@ def isometric(mode, data):
     base, grid = (("#e5e9eb", "#adb8bf") if mode == "dark"
                   else ("#e7ecef", "#b9c3cb"))
     greens = [
-        ("#a7e8b5", "#6cc481", "#8ed69e"),
-        ("#6bd583", "#2d9a52", "#4bb969"),
-        ("#35b866", "#1c793e", "#25974d"),
-        ("#268a4d", "#105b34", "#19723f"),
+        ("#8ed39f", "#50a66b", "#71bf86"),
+        ("#52bc79", "#277e47", "#3b9e60"),
+        ("#279c56", "#155e35", "#1e7b45"),
+        ("#207b47", "#10512d", "#17643a"),
     ]
 
     def point(i, j, z=0):
@@ -189,41 +192,77 @@ def isometric(mode, data):
                  + face([front_t, r_t, r, front], right)
                  + face([back_t, r_t, front_t, l_t], top) + "</g>")
 
-    # Keep the adjacent copy limited to metrics calculated from the same
-    # daily tiles; do not label all contributions as commits.
+    # All statistics come from the very same calendar cells. A zero on
+    # the last date does not end a streak that still has today to continue.
     _, _, fg, muted, accent, _ = THEMES[mode]
     total = sum(d["contributionCount"] for d in days.values())
     active_days = sum(d["contributionCount"] > 0 for d in days.values())
+    counts = {i * 7 + j: day["contributionCount"] for (i, j), day in days.items()}
     longest = streak = 0
     previous_slot = None
-    for i, j in sorted(days):
-        slot = i * 7 + j
-        if days[i, j]["contributionCount"] > 0:
+    for slot in sorted(counts):
+        if counts[slot] > 0:
             streak = streak + 1 if previous_slot is not None and slot == previous_slot + 1 else 1
             previous_slot = slot
             longest = max(longest, streak)
         else:
             streak, previous_slot = 0, None
-    best_day = max((d["contributionCount"] for d in days.values()), default=0)
 
-    metrics = [
-        (stats_x, 79, f"{total:,}", "Contributions"),
-        (stats_x + 165, 79, f"{active_days:,}", "Active days"),
-        (stats_x, 138, f"{longest} days", "Longest streak"),
-        (stats_x + 165, 138, f"{best_day:,}", "Most in one day"),
-    ]
-    c.append('<g font-family="system-ui,Segoe UI,Arial,sans-serif" id="activity-summary">'
-             + text(stats_x, 38, "Contribution activity", fg, 19, 650))
-    for x, y, value, label in metrics:
-        c.extend([text(x, y, value, accent, 28, 700),
-                  text(x, y + 20, label, muted, 14)])
+    last_slot = max(counts, default=-1)
+    if not counts.get(last_slot, 0):
+        last_slot -= 1
+    current = 0
+    while counts.get(last_slot, 0) > 0:
+        current += 1
+        last_slot -= 1
+    best_day = max(counts.values(), default=0)
+    average = total / len(counts) if counts else 0
+
+    # Compact, original outline glyphs and text-only groups. The accents
+    # follow GitHub's green palette rather than adding a competing color.
+    glyphs = {
+        "stack": '<rect x="9" y="3.5" width="11" height="17" rx="2"/><path d="M6 5H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h2"/>',
+        "flame": '<path d="M12 2c1 4.5-3.4 6.2-2.7 10.3C7.9 11.6 7 10 7 8.2 4.8 10.8 4 13 4 15.2a8 8 0 0 0 16 0c0-4.5-3.7-8.9-8-13.2Z"/><path d="M12 14c2.4 2.5 3 4.5 0 6-2.8-1.5-2.3-3.5 0-6Z"/>',
+        "spark": '<path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/>',
+        "activity": '<path d="M2 12h5m10 0h5"/><circle cx="12" cy="12" r="4"/>',
+        "peak": '<path d="M12 3v13M7 8l5-5 5 5M3 20h2m4 0h2m4 0h2m4 0h1"/>',
+        "average": '<path d="M12 3v6m-4-3 4 4 4-4M3 12h2m4 0h2m4 0h2m4 0h1M12 21v-6m-4 3 4-4 4 4"/>',
+        "calendar": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/>',
+    }
+
+    def icon(name, y, color):
+        return (f'<g transform="translate({stats_x},{y-17}) scale(.8)" fill="none" '
+                f'stroke="{color}" stroke-width="1.8" stroke-linecap="round" '
+                f'stroke-linejoin="round">{glyphs[name]}</g>')
+
+    def group_heading(name, label, y):
+        return icon(name, y, accent) + text(stats_x + 29, y, label, accent, 19, 650)
+
+    def days_label(n):
+        return f"{n} day" + ("" if n == 1 else "s")
+
+    def metric(name, label, value, y):
+        return (icon(name, y, muted) + text(stats_x + 29, y, label, muted, 16, 450)
+                + text(width - 31, y, value, fg, 16, 650, "end"))
+
+    c.append('<g font-family="system-ui,Segoe UI,Arial,sans-serif" id="activity-summary">')
+    c.extend([
+        group_heading("stack", "Contribution streaks", 38),
+        metric("flame", "Current streak", days_label(current), 66),
+        metric("spark", "Longest streak", days_label(longest), 92),
+        group_heading("activity", "Daily contributions", 128),
+        metric("peak", "Highest in a day", f"{best_day:,}", 156),
+        metric("average", "Average per day", f"{average:.2f}", 182),
+        icon("calendar", 210, muted),
+        text(stats_x + 29, 210, f"{total:,} contributions · {active_days:,} active days", muted, 13, 450),
+    ])
     c.append("</g>")
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">'
            '<title id="title">3D contribution calendar</title>'
            '<desc id="desc">A rolling calendar of GitHub contributions. Each tile is one day; '
-           'green columns rise with contribution count. Summary figures show contributions, active days, longest streak and the highest daily count.</desc>'
+           'green columns rise with contribution count. The summary shows current and longest streaks, peak daily count, average daily contributions, total contributions and active days.</desc>'
            + "".join(c) + "</svg>\n")
     (OUT / f"contribution-landscape-{mode}.svg").write_text(svg, encoding="utf-8")
 
