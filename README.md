@@ -52,9 +52,9 @@ Hi, I'm **Rupesh**. I build full-stack systems, explore on-device computer visio
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=radar-layout-1">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-light.svg?v=radar-layout-1">
-  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=radar-layout-1" width="440" alt="Skill radar showing documented usage across five project and internship contexts">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=skill-ratings-1">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-light.svg?v=skill-ratings-1">
+  <img src="https://raw.githubusercontent.com/rupeshsurve01/rupeshsurve01/main/assets/skill-radar-dark.svg?v=skill-ratings-1" width="440" alt="Self-assessed skill radar: Frontend 95%, Backend / API 85%, Database 83%, AI / ML 75%, DSA 80%, DevOps 65%, Automation 72%">
 </picture>
 
 </td>

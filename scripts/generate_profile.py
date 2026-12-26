@@ -168,17 +168,9 @@ def refresh_showcase(repos, langs, contributions=None):
 
 
 def generate_radars(langs):
-    """Draw matching radars for documented skills and configurable technology ratings."""
+    """Draw matching radars for self-assessed skill and technology ratings."""
     import math
     config = json.loads((OUT / "skills.json").read_text(encoding="utf-8"))
-    scope = set(config["scope"])
-    axes = config["axes"]
-    skill_names = [a["label"] for a in axes]
-    counts = [len(set(a["evidence"]) & scope) for a in axes]
-    total = sum(langs.values())
-    pairs = [(name, count * 100 / total) for name, count in langs.most_common(6)] if total else []
-    pairs += [("—", 0)] * (6 - len(pairs))
-    peak = max([v for _, v in pairs] + [0.0001])
     colors = {
         "dark": ("#e6edf3", "#8b949e", "#30363d", "#39d353", "#7ee787"),
         "light": ("#1f2328", "#59636e", "#d0d7de", "#1a7f37", "#2da44e"),
@@ -213,13 +205,12 @@ def generate_radars(langs):
                f'<title>{escape(title)}</title><g font-family="system-ui,Segoe UI,Arial,sans-serif">' + "".join(c) + "</g></svg>\n")
         (OUT / f"{name}-{mode}.svg").write_text(svg, encoding="utf-8")
     for mode in colors:
-        draw("skill-radar", mode, config["title"], skill_names, [v / len(scope) for v in counts],
-             [f"{v}/{len(scope)}" for v in counts], f"Documented use across {len(scope)} projects / internship contexts")
-        ratings = config["technology_ratings"]
-        tech_axes = ratings["axes"]
-        draw("technology-radar", mode, ratings["title"], [a["label"] for a in tech_axes],
-             [a["value"] / 100 for a in tech_axes], [f'{a["value"]:g}%' for a in tech_axes],
-             ratings["note"])
+        for name, key in (("skill-radar", "skill_ratings"), ("technology-radar", "technology_ratings")):
+            ratings = config[key]
+            axes = ratings["axes"]
+            draw(name, mode, ratings["title"], [a["label"] for a in axes],
+                 [a["value"] / 100 for a in axes], [f'{a["value"]:g}%' for a in axes],
+                 ratings["note"])
 
 
 def main():

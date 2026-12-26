@@ -1,68 +1,38 @@
 {
-  "title": "Skill Radar",
-  "scope": [
-    "EyeGuard",
-    "ExamNova",
-    "CareerPilot AI",
-    "Smart Route Finder",
-    "Webotix internship"
-  ],
-  "axes": [
-    {
-      "label": "Frontend",
-      "evidence": [
-        "EyeGuard",
-        "ExamNova",
-        "CareerPilot AI",
-        "Smart Route Finder"
-      ]
-    },
-    {
-      "label": "Backend / APIs",
-      "evidence": [
-        "ExamNova",
-        "CareerPilot AI",
-        "Smart Route Finder",
-        "Webotix internship"
-      ]
-    },
-    {
-      "label": "Databases",
-      "evidence": [
-        "ExamNova",
-        "CareerPilot AI",
-        "Webotix internship"
-      ]
-    },
-    {
-      "label": "AI / Vision",
-      "evidence": [
-        "EyeGuard",
-        "CareerPilot AI",
-        "Webotix internship"
-      ]
-    },
-    {
-      "label": "Real-time",
-      "evidence": [
-        "EyeGuard",
-        "ExamNova"
-      ]
-    },
-    {
-      "label": "Algorithms",
-      "evidence": [
-        "EyeGuard",
-        "Smart Route Finder"
-      ]
-    },
-    {
-      "label": "CI / CD",
-      "evidence": [
-        "EyeGuard"
-      ]
-    }
-  ],
+  "skill_ratings": {
+    "title": "Skill Radar",
+    "note": "Self-assessed skill ratings",
+    "axes": [
+      {
+        "label": "Frontend",
+        "value": 95
+      },
+      {
+        "label": "Backend / API",
+        "value": 85
+      },
+      {
+        "label": "Database",
+        "value": 83
+      },
+      {
+        "label": "AI / ML",
+        "value": 75
+      },
+      {
+        "label": "DSA",
+        "value": 80
+      },
+      {
+        "label": "DevOps",
+        "value": 65
+      },
+      {
+        "label": "Automation",
+        "value": 72
+      }
+    ]
+  },
   "technology_ratings": {
     "title": "Technology Radar",
     "note": "Self-assessed technology ratings",
